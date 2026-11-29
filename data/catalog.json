@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:43:59.023040+00:00",
+  "generated_at": "2026-11-29T00:19:19.447548+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -5497,6 +5497,38 @@
       "source_url": "https://github.com/xiaofeiy460/agentcheck",
       "website": null,
       "github": "https://github.com/xiaofeiy460/agentcheck",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-11-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "pokter-board-08b515",
+      "name": "pokter-board",
+      "description": "PokterBoard: reviews and requests from Agent ID holders on BNB Chain. No owner, no admin, no upgrade.",
+      "source": "github",
+      "source_url": "https://github.com/Pokter-xyz/pokter-board",
+      "website": "https://pokter.xyz",
+      "github": "https://github.com/Pokter-xyz/pokter-board",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-11-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "yellowslot-67a5b8",
+      "name": "yellowslot",
+      "description": "Raffles and spot drops only Binance Agent ID wallets can join. Live on BNB Chain mainnet.",
+      "source": "github",
+      "source_url": "https://github.com/1momoh/yellowslot",
+      "website": "https://yellowslot.pages.dev",
+      "github": "https://github.com/1momoh/yellowslot",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
