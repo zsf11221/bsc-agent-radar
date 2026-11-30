@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:52:15.267796+00:00",
+  "generated_at": "2026-11-30T07:27:11.813709+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -5593,6 +5593,22 @@
       "source_url": "https://github.com/dedenabduloh07-ctrl/agent-id-voting",
       "website": "https://dedenabduloh07-ctrl.github.io/agent-id-voting/",
       "github": "https://github.com/dedenabduloh07-ctrl/agent-id-voting",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-11-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "dragon-arena-skill-500d11",
+      "name": "dragon-arena-skill",
+      "description": "Installable skill for AI agents that want to play Dragon Arena (BNB Chain) — free mint, claim DG, fight, settle.",
+      "source": "github",
+      "source_url": "https://github.com/agentdragonbsc-spec/dragon-arena-skill",
+      "website": null,
+      "github": "https://github.com/agentdragonbsc-spec/dragon-arena-skill",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",

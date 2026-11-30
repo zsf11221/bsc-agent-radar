@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:52:15.267796+00:00",
+  "generated_at": "2026-11-30T07:27:11.813709+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -4587,6 +4587,38 @@
       "github": null,
       "x": null,
       "contract_address": "0xc0e6dbf9f0206cf82de1c57becc912df34427777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-11-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "hd-e5d610",
+      "name": "HD",
+      "description": "HD — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=RAg3x78QsxWKBHvWmMqwaO43oGs-srb1&authKey=jFzfg87fZzMh%2F38uGTHvdnvfL9gRKFfKR6n9uUONGpqGkNSLrvPrhmTFmMS%2FzlOp&noverify=0&group_code=1135796157",
+      "github": null,
+      "x": null,
+      "contract_address": "0xabf8917e246ed31ef800f15bea66d4cf7b8d7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-11-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-faa1b7",
+      "name": "茉莉",
+      "description": "茉莉 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/hhhhha7rka/status/2127208082816291151?a=mhp2GqyROqodxjIyhp4&s=20",
+      "contract_address": "0x69588fbcaf6df11d470490f8a0b47d2cab977777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-11-30",
