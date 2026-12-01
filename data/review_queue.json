@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:02:00.498255+00:00",
+  "generated_at": "2026-12-01T10:31:55.081324+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -4622,6 +4622,54 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-11-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-bede1c",
+      "name": "小微",
+      "description": "小微 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/Weixin_WeChat/status/2123007668986286494?a=ZxAdgutlQuID8cM3QYI&s=20",
+      "contract_address": "0x7effea5134b90d1ac3bff885fd15bb48d6107777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-01",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-79d747",
+      "name": "旺柴",
+      "description": "WangChai — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.wangchai.io/",
+      "github": null,
+      "x": "https://x.com/wangchaionbnb",
+      "contract_address": "0xe34c4b1ce001d080057753979b718f6715507777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-01",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-4ec25f",
+      "name": "马嘉祺",
+      "description": "马嘉祺 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/MiniMax_AI/status/2052767289859326432",
+      "contract_address": "0xa2918c529c64cee6cc7faa225ece465fa4607777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-01",
       "verified": false,
       "verification": "未核验"
     }
