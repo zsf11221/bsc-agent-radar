@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:37:27.902448+00:00",
+  "generated_at": "2026-12-03T11:08:19.708073+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -4782,6 +4782,38 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-02",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-7b51c1",
+      "name": "扫地僧",
+      "description": "MopMonkAI — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=1&sn=edb52f15878b161a894b671fd907456b&chksm=f0b8c5b439ada380a0210dc8faa9223d6f5b67ad0ff1972748e21df696528116c28d7ea0ce64&scene=0&xtrack=1#rd",
+      "github": null,
+      "x": "https://x.com/tudouxyz/status/2128316905585074482",
+      "contract_address": "0x19940779672aca745f8cb35dc4b33eb05f2c7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-03",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "aidog-5778ff",
+      "name": "AIDOG",
+      "description": "AIDOG — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/77_PDD",
+      "contract_address": "0x78ac2138e2a87d78637e6d6e996af81818d47777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-03",
       "verified": false,
       "verification": "未核验"
     }
