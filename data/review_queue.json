@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:45:43.362018+00:00",
+  "generated_at": "2026-12-04T23:42:38.319582+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -4987,6 +4987,22 @@
       "github": null,
       "x": "https://x.com/Rainmaker1973/status/2128866927149723910",
       "contract_address": "0x39c0db93a108a9a16aec90281f536c17fd957777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-05",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "xanai-0a3ac6",
+      "name": "XANAI",
+      "description": "Xanai — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://xanai.io/",
+      "github": null,
+      "x": "https://x.com/xanai_tech",
+      "contract_address": "0xf05a172a2416bd516cc364e9f6b8c7bbc96fe108",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-05",

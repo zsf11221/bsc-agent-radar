@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:45:43.362018+00:00",
+  "generated_at": "2026-12-04T23:42:38.319582+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6268,6 +6268,38 @@
       "x": null,
       "contract_address": null,
       "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-05",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "claimboard-agent-id-d886d8",
+      "name": "claimboard-agent-id",
+      "description": "ClaimBoard — one board for every token claim your Agent ID can make. BNB Chain Agent ID Hackathon entry.",
+      "source": "github",
+      "source_url": "https://github.com/Victorcollin123/claimboard-agent-id",
+      "website": "https://victorcollin123.github.io/claimboard-agent-id/",
+      "github": "https://github.com/Victorcollin123/claimboard-agent-id",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-05",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "miagente-bnb-5aac15",
+      "name": "miagente-bnb",
+      "description": "Agente BNB A2A del taller BNB Agent Lab (BSC Testnet)",
+      "source": "github",
+      "source_url": "https://github.com/vicentewolde/miagente-bnb",
+      "website": null,
+      "github": "https://github.com/vicentewolde/miagente-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-05",
       "verified": false,
