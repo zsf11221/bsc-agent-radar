@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:39:56.194052+00:00",
+  "generated_at": "2026-12-04T16:45:43.362018+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -4974,6 +4974,22 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-04",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "groksie-d2fdcf",
+      "name": "Groksie",
+      "description": "GroksieAI — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/Rainmaker1973/status/2128866927149723910",
+      "contract_address": "0x39c0db93a108a9a16aec90281f536c17fd957777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-05",
       "verified": false,
       "verification": "未核验"
     }
