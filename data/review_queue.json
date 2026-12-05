@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:18:43.926355+00:00",
+  "generated_at": "2026-12-05T22:59:02.032118+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5019,6 +5019,38 @@
       "github": null,
       "x": "https://x.com/i/status/2129238621240889836",
       "contract_address": "0x1c9c0d2fb9bd9e33729c2784dae2586eb1a27777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "rime-1a2469",
+      "name": "RIME",
+      "description": "RIME — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://askrime.fun/",
+      "github": null,
+      "x": "https://x.com/rimemodels",
+      "contract_address": "0x32c8218c8b7c218c010efa0c1a546bef54ec7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "rime-2641e0",
+      "name": "RIME",
+      "description": "RIME — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://askrime.fun/",
+      "github": null,
+      "x": "https://x.com/rimemodels",
+      "contract_address": "0xeb778ae881e09fe39a31d85aafc082045ad87777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-06",
