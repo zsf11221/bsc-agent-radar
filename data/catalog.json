@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:59:55.201635+00:00",
+  "generated_at": "2026-12-05T16:18:43.926355+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6318,6 +6318,54 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-05",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agentics-forum-689303",
+      "name": "agentics-forum",
+      "description": "Agentics Forum - The .ai social network on BNB Smart Chain",
+      "source": "github",
+      "source_url": "https://github.com/vibecoder-indie/agentics-forum",
+      "website": null,
+      "github": "https://github.com/vibecoder-indie/agentics-forum",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "su92-bscbm-f26-094-bot-7c8c60",
+      "name": "su92-bscbm-f26-094-bot",
+      "description": "My GitHub profile showcasing my AI Agent projects, Python development, Artificial Intelligence, and Cybersecurity learning journey.",
+      "source": "github",
+      "source_url": "https://github.com/su92-bscbm-f26-094-bot/su92-bscbm-f26-094-bot",
+      "website": null,
+      "github": "https://github.com/su92-bscbm-f26-094-bot/su92-bscbm-f26-094-bot",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "slowdayslab-tools-d65c34",
+      "name": "slowdayslab-tools",
+      "description": "On-chain tools built with AI agents: Telegram contract-safety check bot and BSC research utilities.",
+      "source": "github",
+      "source_url": "https://github.com/ethenxuy/slowdayslab-tools",
+      "website": null,
+      "github": "https://github.com/ethenxuy/slowdayslab-tools",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-06",
       "verified": false,
       "verification": "未核验"
     }

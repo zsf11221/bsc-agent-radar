@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:59:55.201635+00:00",
+  "generated_at": "2026-12-05T16:18:43.926355+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5006,6 +5006,22 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-05",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "artex-75207f",
+      "name": "Artex",
+      "description": "Artex — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/i/status/2129238621240889836",
+      "contract_address": "0x1c9c0d2fb9bd9e33729c2784dae2586eb1a27777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-06",
       "verified": false,
       "verification": "未核验"
     }
