@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:42:38.319582+00:00",
+  "generated_at": "2026-12-05T06:59:55.201635+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6297,6 +6297,22 @@
       "source_url": "https://github.com/vicentewolde/miagente-bnb",
       "website": null,
       "github": "https://github.com/vicentewolde/miagente-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-05",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "token-desk-7865a4",
+      "name": "token-desk",
+      "description": "Token Desk - autonomous BSC token due-diligence agent (SLAY HACKS 2026). Live screening via BscScan + DexScreener, LLM memos, static feed.",
+      "source": "github",
+      "source_url": "https://github.com/belski21-growl/token-desk",
+      "website": null,
+      "github": "https://github.com/belski21-growl/token-desk",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
