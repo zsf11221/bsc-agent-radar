@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:51:50.420172+00:00",
+  "generated_at": "2026-12-06T13:05:47.417395+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6393,6 +6393,22 @@
       "source_url": "https://github.com/rumxyz/agent-streaks",
       "website": null,
       "github": "https://github.com/rumxyz/agent-streaks",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "web3guard-mcp-ef95ad",
+      "name": "web3guard-mcp",
+      "description": "MCP server for Web3Guard Pro: multi-chain token honeypot & tax simulation (Base, BSC, Arbitrum, Solana), pre-sign EVM anti-drainer tx/Permit2 firewall, 6-chain wallet risk profiling, and Web3 phishing URL screening for Claude, Cursor, and AI agents.",
+      "source": "github",
+      "source_url": "https://github.com/e2289450629/web3guard-mcp",
+      "website": "https://guard.dovafy.com",
+      "github": "https://github.com/e2289450629/web3guard-mcp",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
