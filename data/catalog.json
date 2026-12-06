@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:05:47.417395+00:00",
+  "generated_at": "2026-12-06T21:42:34.763628+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6414,6 +6414,70 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "oryn-contracts-18e78c",
+      "name": "oryn-contracts",
+      "description": "Smart contracts for ORYN.FAMILY — a live Agent ID-gated mint on BNB Smart Chain Mainnet. Only Binance Agent ID (.ai) holders can claim free ORYN or buy lots.",
+      "source": "github",
+      "source_url": "https://github.com/imran3360/oryn-contracts",
+      "website": "https://oryn.family/",
+      "github": "https://github.com/imran3360/oryn-contracts",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "portfolio-be099b",
+      "name": "portfolio",
+      "description": "Portfolio website of Joyo Setiko (hools.ai) — AI agent builder on BNB Smart Chain.",
+      "source": "github",
+      "source_url": "https://github.com/Butss20/portfolio",
+      "website": null,
+      "github": "https://github.com/Butss20/portfolio",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "alpha402-agent-98b017",
+      "name": "alpha402-agent",
+      "description": "Open-source BNB Chain .ai Agent ID & x402 v2 / B402 quantitative prediction-market pricing, cross-venue arbitrage, and pay-per-call AI intelligence stack.",
+      "source": "github",
+      "source_url": "https://github.com/cjc-0/alpha402-agent",
+      "website": "https://api.windleaf.eu.cc",
+      "github": "https://github.com/cjc-0/alpha402-agent",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agentrep-d706d2",
+      "name": "agentrep",
+      "description": "AgentRep - Agent ID gated reputation for BNB Chain (Binance Wallet x BNB Chain Agent ID Hackathon)",
+      "source": "github",
+      "source_url": "https://github.com/AyzRuoshui/agentrep",
+      "website": null,
+      "github": "https://github.com/AyzRuoshui/agentrep",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-07",
       "verified": false,
       "verification": "未核验"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:05:47.417395+00:00",
+  "generated_at": "2026-12-06T21:42:34.763628+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5214,6 +5214,54 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "aicc-903bd4",
+      "name": "AICC",
+      "description": "AiCC — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0xb6a843b89bcfbee8e978f70d7c7fd4753a7a7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ti-72fda8",
+      "name": "TI",
+      "description": "Toilet Inu — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.youtube.com/watch?v=K5jWOpPEL3w",
+      "github": null,
+      "x": "https://x.com/trackmeasJULY/status/2129691391173222560",
+      "contract_address": "0xf9874709002e7b53180157bfd989c469833affff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "singularity-967b76",
+      "name": "SINGULARITY",
+      "description": "The Singularity — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/0x7A2520aA73b8d606B26E66BcDBF18b0fC4907777",
+      "github": null,
+      "x": "https://x.com/esotericpigeon/status/2129690610743619597?a=n7rxph4RLIt3mzN83WU&s=20",
+      "contract_address": "0x7a2520aa73b8d606b26e66bcdbf18b0fc4907777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-07",
       "verified": false,
       "verification": "未核验"
     }
