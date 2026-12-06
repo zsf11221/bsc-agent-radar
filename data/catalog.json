@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:59:02.032118+00:00",
+  "generated_at": "2026-12-06T03:51:50.420172+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6361,6 +6361,38 @@
       "source_url": "https://github.com/ethenxuy/slowdayslab-tools",
       "website": null,
       "github": "https://github.com/ethenxuy/slowdayslab-tools",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "dotbots-contracts-3ba588",
+      "name": "dotbots-contracts",
+      "description": "Smart contracts for dotBots: one fully on-chain bot per .ai Agent ID on BNB Chain. Bot Battle is live on mainnet at play.dotbots.app. Verified on Sourcify and BscScan.",
+      "source": "github",
+      "source_url": "https://github.com/dotbotsai/dotbots-contracts",
+      "website": "https://dotbots.app",
+      "github": "https://github.com/dotbotsai/dotbots-contracts",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-06",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agent-streaks-57ffee",
+      "name": "agent-streaks",
+      "description": "Daily on-chain check-in for Binance Agent ID holders — streaks, soulbound badges, public leaderboard. Built for the Binance Wallet x BNB Chain Agent ID Hackathon.",
+      "source": "github",
+      "source_url": "https://github.com/rumxyz/agent-streaks",
+      "website": null,
+      "github": "https://github.com/rumxyz/agent-streaks",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
