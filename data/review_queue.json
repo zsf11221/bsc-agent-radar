@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:42:34.763628+00:00",
+  "generated_at": "2026-12-07T03:10:27.148889+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5259,6 +5259,38 @@
       "github": null,
       "x": "https://x.com/esotericpigeon/status/2129690610743619597?a=n7rxph4RLIt3mzN83WU&s=20",
       "contract_address": "0x7a2520aa73b8d606b26e66bcdbf18b0fc4907777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ai-c76b13",
+      "name": "AI",
+      "description": "AI — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/",
+      "github": null,
+      "x": "https://x.com/i/status/2129476360980898209",
+      "contract_address": "0xbbb1facd245c056968f95e0f28245301e7c0ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-34b2cd",
+      "name": "多闪仔仔",
+      "description": "多闪仔仔 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/miners888/status/2129736273120338254",
+      "contract_address": "0xeed2750f2b4ac4d3db6391bbcf90faca58277777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-07",
