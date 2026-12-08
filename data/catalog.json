@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:55:53.184470+00:00",
+  "generated_at": "2026-12-08T04:11:26.022836+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6542,6 +6542,22 @@
       "token_status": "no_token",
       "chain": 56,
       "first_seen": "2026-12-07",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "bawdesk-ab10f9",
+      "name": "BawDesk",
+      "description": "The Ultimate Personal Desk for your Binance .ai Agentic Wallet: • Positions, Trades, Presales, Airdrops, Receives & Sends — zero noise • Encrypted locally with your client-side Vault Key (never sent to servers) • On-Chain Verified Snapshots & 1200×630 Portfolio Cards",
+      "source": "github",
+      "source_url": "https://github.com/azmaintkb/BawDesk",
+      "website": null,
+      "github": "https://github.com/azmaintkb/BawDesk",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-08",
       "verified": false,
       "verification": "未核验"
     }
