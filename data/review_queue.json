@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:11:26.022836+00:00",
+  "generated_at": "2026-12-08T16:26:44.166401+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5470,6 +5470,38 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-08",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "happywan-al-3e27a1",
+      "name": "HappyWan Al",
+      "description": "阿里巴巴的新一代视频模型 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://qm.qq.com/q/WQGX2fcHUQ",
+      "github": null,
+      "x": "https://x.com/happywanai/status/2129968179116113926?a=fXhtqFIPV77s5ZQFPwM&s=46",
+      "contract_address": "0x0d4462012aa6311d2278d28fe87206efc6b57777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-09",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "kit-4d7ef7",
+      "name": "KIT",
+      "description": "KIT — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "kitcoin.ai",
+      "github": null,
+      "x": "x.com/kitthecalico",
+      "contract_address": "0x2599e20731a3108c4a52c08fe363b5fa01ea7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-09",
       "verified": false,
       "verification": "未核验"
     }
