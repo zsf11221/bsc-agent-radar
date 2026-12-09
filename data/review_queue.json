@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:26:44.166401+00:00",
+  "generated_at": "2026-12-09T02:24:03.421676+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5499,6 +5499,22 @@
       "github": null,
       "x": "x.com/kitthecalico",
       "contract_address": "0x2599e20731a3108c4a52c08fe363b5fa01ea7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-09",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ouroboros-d41a8a",
+      "name": "OUROBOROS",
+      "description": "The Ouroboros — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://commonsensebrief.substack.com/p/ai-is-a-snake-eating-its-own-tail",
+      "github": null,
+      "x": "https://x.com/heisenberg83/status/2130487657881108511?a=H_LCmYHaOiJDrEqm3M0&s=20",
+      "contract_address": "0x36b3cb5d5d859131eb3c596dfb7c9d4606bd7777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-09",
