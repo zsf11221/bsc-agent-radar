@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:24:03.421676+00:00",
+  "generated_at": "2026-12-09T16:14:29.439419+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5518,6 +5518,38 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-09",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ebele-d69a84",
+      "name": "EBELE",
+      "description": "Justice For Ebele — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.bbc.com/news/articles/cqg7lp32knr4o",
+      "github": null,
+      "x": "https://x.com/ITWILLRUN/status/2130697406350016691",
+      "contract_address": "0xaf9b55e98eae704521218ff139e12a7200367777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-10",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "jenny-0c83dd",
+      "name": "JENNY",
+      "description": "JENNY — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/binance/status/2130631110329602557",
+      "contract_address": "0xff33240c110dddb9a41f1ad9a296edec2af87777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-10",
       "verified": false,
       "verification": "未核验"
     }
