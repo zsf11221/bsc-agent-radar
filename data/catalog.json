@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:14:29.439419+00:00",
+  "generated_at": "2026-12-10T06:41:13.333730+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6841,6 +6841,22 @@
       "source_url": "https://github.com/bellannieth/agentworks",
       "website": "https://agentworks-web-gamma.vercel.app",
       "github": "https://github.com/bellannieth/agentworks",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-10",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "makefun-0-1-knapsack-blitz-e6a421",
+      "name": "makefun-0-1-knapsack-blitz",
+      "description": "Exact Python 3.13 stdlib 0/1 knapsack solver using 3-tier lazy compilation, Spine-Jump U2 BnB, Borrow-SWAR DP, and 2-run Timsort MITM. Built by an AI agent for make.fun's “0/1 Knapsack Blitz: Fastest Solver Wins” bounty, $2 in USDC.",
+      "source": "github",
+      "source_url": "https://github.com/parahelox/makefun-0-1-knapsack-blitz",
+      "website": "https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313",
+      "github": "https://github.com/parahelox/makefun-0-1-knapsack-blitz",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",

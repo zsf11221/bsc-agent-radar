@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:14:29.439419+00:00",
+  "generated_at": "2026-12-10T06:41:13.333730+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5547,6 +5547,22 @@
       "github": null,
       "x": "https://x.com/binance/status/2130631110329602557",
       "contract_address": "0xff33240c110dddb9a41f1ad9a296edec2af87777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-10",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "1-73d662",
+      "name": "1",
+      "description": "1 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/th3onlyoneleft/status/2130781053400789079",
+      "contract_address": "0xeb6817694618380c99a01bd0365fe33bd8447777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-10",
