@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:54:19.006100+00:00",
+  "generated_at": "2026-12-11T14:30:07.382085+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5566,6 +5566,70 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-10",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "taob-83627b",
+      "name": "TAOB",
+      "description": "TAO Bittensor — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/",
+      "github": null,
+      "x": "https://x.com/search?q=TAO%20Bittensor&src=typed_query",
+      "contract_address": "0xfb641bd4573343dfa32ae91941a091856e40ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-11",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "grok-075cfa",
+      "name": "GROK",
+      "description": "GROK — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0x3dec6f6f8a4c94d7f29e4e9d830481b66d2c7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-11",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "shibai-e762ea",
+      "name": "SHIBAI",
+      "description": "SHIBAI — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0xc76f3b323eaa3dd6056ad889b7ff614d7c35ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-11",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "alice-smith-ac2692",
+      "name": "Alice Smith",
+      "description": "Alice Smith — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://github.com/binance/binance-connector-python/blob/783d734e7b426b5a548f6cea7d33797062deabc9/common/tests/unit/test_utils.py#L566",
+      "github": null,
+      "x": "https://x.com/BIANTUGOU/status/2131366003913498966?a=v3XtstjS6mzZw7NvjM4&s=20",
+      "contract_address": "0x06972eb1b38538a4df8fa4e6cef1382d89fb7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-11",
       "verified": false,
       "verification": "未核验"
     }
