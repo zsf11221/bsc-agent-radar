@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:30:07.382085+00:00",
+  "generated_at": "2026-12-12T07:32:12.753356+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5630,6 +5630,38 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-11",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "metavra-998657",
+      "name": "METAVRA",
+      "description": "Metavra — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://x.com/_pogai_/status/2131652701239046384",
+      "github": null,
+      "x": "https://x.com/_pogai_/status/2131652701239046384",
+      "contract_address": "0x9426f0bb4893004bcea253740a086c5637787777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-12",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "calypso-38dd60",
+      "name": "CALYPSO",
+      "description": "Claudeligula — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://x.com/claudeligula",
+      "github": null,
+      "x": "https://x.com/OwnTheW0rld/status/2131480458181452100",
+      "contract_address": "0x81536cd3a5caed65a2a757febfbf2a7638b77777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-12",
       "verified": false,
       "verification": "未核验"
     }
