@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:32:12.753356+00:00",
+  "generated_at": "2026-12-12T23:53:36.334516+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -6910,6 +6910,54 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-11",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "airdrop-terverifikasi-safety-checks-3ce9e8",
+      "name": "airdrop-terverifikasi-safety-checks",
+      "description": "Free crypto safety checks (contract, phishing link, token approval) + pay-per-call x402 API and MCP server for AI agents",
+      "source": "github",
+      "source_url": "https://github.com/miftaqun/airdrop-terverifikasi-safety-checks",
+      "website": "https://airdropterverifikasi.com",
+      "github": "https://github.com/miftaqun/airdrop-terverifikasi-safety-checks",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-13",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "aiochainscan-3e16dc",
+      "name": "aiochainscan",
+      "description": "Async multi-provider blockchain explorer client for Python & AI agents — Etherscan, Blockscout, NodeReal (BSC) and more",
+      "source": "github",
+      "source_url": "https://github.com/VaitaR/aiochainscan",
+      "website": "https://pypi.org/project/aiochainscan/",
+      "github": "https://github.com/VaitaR/aiochainscan",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-13",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "skverity-x402-compliance-7076b0",
+      "name": "skverity-x402-compliance",
+      "description": "SKVerity v3.4.2 — Multi-Chain Stablecoin Wire-Preflight (TRON TRC-20 USDT, Ethereum L1, BNB Chain, Base), OFAC/KYB Gatekeeper, ERC-8004 (#1234430) & x402 v2 OpenAPI/Bazaar Schemas + Node/Python Agent SDKs.",
+      "source": "github",
+      "source_url": "https://github.com/Stayfinmatch/skverity-x402-compliance",
+      "website": "https://skdatalabs.com",
+      "github": "https://github.com/Stayfinmatch/skverity-x402-compliance",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-13",
       "verified": false,
       "verification": "未核验"
     }
