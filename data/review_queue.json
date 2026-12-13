@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:53:36.334516+00:00",
+  "generated_at": "2026-12-13T12:45:49.186304+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5755,6 +5755,22 @@
       "github": null,
       "x": null,
       "contract_address": "0x56f7445ca0da6feead6b49882911cf43a054ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-13",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "brainfry-2c4538",
+      "name": "BRAINFRY",
+      "description": "AI Brain Fry — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/0xa9AAE0AcE5f673108747090A43042eCe44227777",
+      "github": null,
+      "x": "https://x.com/#0xa9AAE0AcE5f673108747090A43042eCe44227777",
+      "contract_address": "0xa9aae0ace5f673108747090a43042ece44227777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-13",
