@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:17:16.400231+00:00",
+  "generated_at": "2026-12-14T22:11:28.671327+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5870,6 +5870,70 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-14",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-b93206",
+      "name": "济公全传",
+      "description": "济公全传 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://v.douyin.com/1j8_KqiFqqg/",
+      "github": null,
+      "x": "https://x.com/i/web/status/2132474156856000923",
+      "contract_address": "0x4a0c8c7e422a78d6ebe8d4e8493141a840637777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-15",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "intact-1dda77",
+      "name": "INTACT",
+      "description": "INTACT-JEPA — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://github.com/zju3dv/INTACT-JEPA",
+      "github": null,
+      "x": "https://x.com/DavidSunok47/status/2132123317746499813",
+      "contract_address": "0x38df742b737d0a139de54757ce5c88d4ab1a7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-15",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "jepa-dcd55d",
+      "name": "JEPA",
+      "description": "JEPA — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://x.com/DavidSunok47/status/2132123317746499813?s=20",
+      "github": null,
+      "x": "https://x.com/thedevrrrrrrr/status/2132395760696062202?a=nVHiShZmw89UfShq-kE&s=20",
+      "contract_address": "0x8b7dbd23b3d7edc424ea5578d5814eff44277777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-15",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-ea604f",
+      "name": "복심이",
+      "description": "Bokshimi — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://x.com/i/trending/2132392489072148801",
+      "github": null,
+      "x": "https://x.com/SDNsmartcity/status/2132525533489479942",
+      "contract_address": "0x822362ec8362e2db8eafcbf82b965c0418bb7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-15",
       "verified": false,
       "verification": "未核验"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:17:16.400231+00:00",
+  "generated_at": "2026-12-14T22:11:28.671327+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7086,6 +7086,22 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-14",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "wasteland-convoy-a2fc08",
+      "name": "wasteland-convoy",
+      "description": "Wasteland Convoy — BNB Chain Web3 廢土車隊 PWA 與 AI Agent 代玩系統",
+      "source": "github",
+      "source_url": "https://github.com/jerry21849/wasteland-convoy",
+      "website": null,
+      "github": "https://github.com/jerry21849/wasteland-convoy",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-15",
       "verified": false,
       "verification": "未核验"
     }
