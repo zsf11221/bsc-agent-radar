@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:45:49.186304+00:00",
+  "generated_at": "2026-12-14T04:17:16.400231+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7022,6 +7022,70 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-13",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "dingit-agent-kit-14834d",
+      "name": "dingit-agent-kit",
+      "description": "Launch, buy and sell DingIt coins on BNB Chain from a terminal, a bot or an AI agent. CLI, TypeScript library and a local MCP server that returns unsigned transactions.",
+      "source": "github",
+      "source_url": "https://github.com/Carlos0xx/dingit-agent-kit",
+      "website": null,
+      "github": "https://github.com/Carlos0xx/dingit-agent-kit",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-14",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "pawpass-f80fb3",
+      "name": "pawpass",
+      "description": "Agent ID-gated NFT membership pass (ERC-721) with sequential tiers, Paw Key charges and merge mechanic. BSC testnet live, Audit Pending.",
+      "source": "github",
+      "source_url": "https://github.com/ekorimba110-star/pawpass",
+      "website": null,
+      "github": "https://github.com/ekorimba110-star/pawpass",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-14",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "binance-agentic-bsc-operations-ad758a",
+      "name": "binance_agentic_bsc_operations",
+      "description": "[toolkit]",
+      "source": "github",
+      "source_url": "https://github.com/lugasrmdhn/binance_agentic_bsc_operations",
+      "website": null,
+      "github": "https://github.com/lugasrmdhn/binance_agentic_bsc_operations",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-14",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "binance-agentic-bsc-operations-b0d599",
+      "name": "binance_agentic_bsc_operations",
+      "description": "[toolkit]",
+      "source": "github",
+      "source_url": "https://github.com/blocktruthdao/binance_agentic_bsc_operations",
+      "website": null,
+      "github": "https://github.com/blocktruthdao/binance_agentic_bsc_operations",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-14",
       "verified": false,
       "verification": "未核验"
     }
