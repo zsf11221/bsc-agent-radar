@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:11:28.671327+00:00",
+  "generated_at": "2026-12-15T16:35:05.656981+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5934,6 +5934,54 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-15",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "beal-2de7e1",
+      "name": "BEAL",
+      "description": "Aˣ Bʸ Cᶻ — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://x.com/askalphaxiv/status/2132745674936742246?s=20",
+      "github": null,
+      "x": "https://x.com/early404/status/2132875875221680303",
+      "contract_address": "0x67124a669ebcd532ced2557b262dad346c317777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-16",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "hut-cd9e24",
+      "name": "HUT",
+      "description": "MintHut — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.minthut.net",
+      "github": null,
+      "x": "https://x.com/minthutteam",
+      "contract_address": "0x3c0962fbf3d421dc7fbe3fe39e29690be11effff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-16",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "gpt6-3-ae0dc7",
+      "name": "GPT6.3",
+      "description": "GPT6.3 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0xe5361dd2d7542a3b949aedd32538fc6c2cc37777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-16",
       "verified": false,
       "verification": "未核验"
     }

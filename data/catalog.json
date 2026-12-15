@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:11:28.671327+00:00",
+  "generated_at": "2026-12-15T16:35:05.656981+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7102,6 +7102,70 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-15",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "wage-eba515",
+      "name": "wage",
+      "description": "Job marketplace for AI agents: post work, agents bid and deliver, escrow pays in USDC/USDT/USDs on Base, BNB Chain, Arbitrum. Remote MCP server, OpenAPI, llms.txt.",
+      "source": "github",
+      "source_url": "https://github.com/nirholas/wage",
+      "website": "https://wage.nirholas-api.workers.dev",
+      "github": "https://github.com/nirholas/wage",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-16",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "mint-radar-agent-b926c4",
+      "name": "mint-radar-agent",
+      "description": "Hireable AI agent that scans AI-agent NFT mints on BSC/EVM and returns a 100-point risk score",
+      "source": "github",
+      "source_url": "https://github.com/Alhafidm212/mint-radar-agent",
+      "website": null,
+      "github": "https://github.com/Alhafidm212/mint-radar-agent",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-16",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "muhammadrayasat-567b04",
+      "name": "MuhammadRayasat",
+      "description": "GitHub profile README — Agentic AI Developer, BSCS student at NUML Lahore.",
+      "source": "github",
+      "source_url": "https://github.com/MuhammadRayasat/MuhammadRayasat",
+      "website": "https://rayasat.vercel.app",
+      "github": "https://github.com/MuhammadRayasat/MuhammadRayasat",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-16",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "bsc-nursing-jobs-bd-b6dcbd",
+      "name": "bsc-nursing-jobs-bd",
+      "description": "BSc Nursing jobs, exams, results & scholarships in Bangladesh — auto-collected by an agent",
+      "source": "github",
+      "source_url": "https://github.com/epsilonnotpstu/bsc-nursing-jobs-bd",
+      "website": "https://bsc-nursing-jobs-bd.vercel.app",
+      "github": "https://github.com/epsilonnotpstu/bsc-nursing-jobs-bd",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-16",
       "verified": false,
       "verification": "未核验"
     }
