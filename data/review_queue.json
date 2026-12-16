@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:35:05.656981+00:00",
+  "generated_at": "2026-12-16T07:56:01.309663+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -5979,6 +5979,22 @@
       "github": null,
       "x": null,
       "contract_address": "0xe5361dd2d7542a3b949aedd32538fc6c2cc37777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-16",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-71f092",
+      "name": "火柴",
+      "description": "Huochai — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://wakeup.sg/chinese-shiba-inu-calligraphy/#:~:text=Huochai",
+      "github": null,
+      "x": "https://x.com/Samonsol1/status/2131800260473143463",
+      "contract_address": "0x9c91a479eb76788b5688db8248288ad9918a7777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-16",
