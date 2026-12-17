@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:49:31.257053+00:00",
+  "generated_at": "2026-12-17T06:59:34.130420+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6203,6 +6203,38 @@
       "github": null,
       "x": "https://x.com/baseminixyz",
       "contract_address": "0x4903906b612eb632b1cd2f404b1c63e3a5ea7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-17",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "pickle-95cd36",
+      "name": "PICKLE",
+      "description": "Pickle AI — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0x0e1ad725e65de8ffd36bcccc10b08981e5337777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-17",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "cst-996926",
+      "name": "CST",
+      "description": "CoinSight — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0x2b8876a80ba322d8a16ad6cce839389e44a87777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-17",
