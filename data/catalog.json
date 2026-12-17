@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:48:28.349093+00:00",
+  "generated_at": "2026-12-17T00:49:31.257053+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7324,6 +7324,22 @@
       "x": null,
       "contract_address": null,
       "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-17",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "celery-web-6ca850",
+      "name": "celery-web",
+      "description": "Celery pixel cards for players and AI agents. Play a free practice round or review a Standard draw on BNB Chain.",
+      "source": "github",
+      "source_url": "https://github.com/celery-web/celery-web",
+      "website": "https://app.celery.trade/",
+      "github": "https://github.com/celery-web/celery-web",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-17",
       "verified": false,
