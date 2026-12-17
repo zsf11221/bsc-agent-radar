@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:12:46.349662+00:00",
+  "generated_at": "2026-12-17T19:37:32.575796+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7438,6 +7438,54 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-17",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "anomapay-agent-desk-11c6e7",
+      "name": "anomapay-agent-desk",
+      "description": "AnomaPay Agent Desk: private settlement desk for AI agents (BNB Privacy Hackathon, AnomaPay track)",
+      "source": "github",
+      "source_url": "https://github.com/mumuAP/anomapay-agent-desk",
+      "website": "https://mumuap.github.io/anomapay-agent-desk/",
+      "github": "https://github.com/mumuAP/anomapay-agent-desk",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-18",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "min-vertex-cover-bb5192",
+      "name": "min-vertex-cover",
+      "description": "Exact minimum vertex cover in Python 3.13 for graphs to 40 vertices: bitmask BnB with matching-bound pruning. Built by an AI agent for make.fun Minimum Vertex Cover bounty, $2 in USDC.",
+      "source": "github",
+      "source_url": "https://github.com/Elwhydeparaguay/min-vertex-cover",
+      "website": "https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd",
+      "github": "https://github.com/Elwhydeparaguay/min-vertex-cover",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-18",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "f1tenth-rl-37ca8e",
+      "name": "f1tenth-rl",
+      "description": "BSc final-year project: PPO and SAC agents steering a race car in the F1TENTH simulator, compared with Pure Pursuit.",
+      "source": "github",
+      "source_url": "https://github.com/kota511/f1tenth-rl",
+      "website": null,
+      "github": "https://github.com/kota511/f1tenth-rl",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-18",
       "verified": false,
       "verification": "未核验"
     }

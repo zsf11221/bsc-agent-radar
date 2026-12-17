@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:12:46.349662+00:00",
+  "generated_at": "2026-12-17T19:37:32.575796+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6286,6 +6286,22 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-17",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "yz-47af9e",
+      "name": "YZ",
+      "description": "YZai Labs — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0x8b03369ced70662b26b06cbf5f771e00b2e67777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-18",
       "verified": false,
       "verification": "未核验"
     }
