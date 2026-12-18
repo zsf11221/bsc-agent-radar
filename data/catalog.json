@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:02:21.248771+00:00",
+  "generated_at": "2026-12-18T17:34:20.626460+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7550,6 +7550,70 @@
       "token_status": "no_token",
       "chain": 56,
       "first_seen": "2026-12-18",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "shroud-agent-e4836a",
+      "name": "shroud-agent",
+      "description": "ShroudAgent: Confidential cross-chain AI agent & treasury router built on NEAR Intents 1Click API for BNB Privacy Hackathon ($10k NEAR Intents track).",
+      "source": "github",
+      "source_url": "https://github.com/wwwaang3/shroud-agent",
+      "website": "https://wwwaang3.github.io/shroud-agent/",
+      "github": "https://github.com/wwwaang3/shroud-agent",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "veil-treasury-df82a7",
+      "name": "veil-treasury",
+      "description": "VeilTreasury — Confidential DAO Payroll, Sealed-Bid Procurement & AI Agent Spend-Cap Guard powered by Zama FHEVM on BNB Chain",
+      "source": "github",
+      "source_url": "https://github.com/wwwaang3/veil-treasury",
+      "website": "https://wwwaang3.github.io/veil-treasury/",
+      "github": "https://github.com/wwwaang3/veil-treasury",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agent-wallet-bsc-b2069a",
+      "name": "agent-wallet-bsc",
+      "description": "Intent-based, policy-guarded swap execution for AI agents on BNB Smart Chain: EIP-712 intents, exact approvals, pre-send simulation, MCP tools.",
+      "source": "github",
+      "source_url": "https://github.com/mayanksharma-eth/agent-wallet-bsc",
+      "website": null,
+      "github": "https://github.com/mayanksharma-eth/agent-wallet-bsc",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "whisperintent-bnb-59eee1",
+      "name": "whisperintent-bnb",
+      "description": "WhisperIntent BNB - Policy-Bounded Confidential AI Agent Treasury & NEAR Confidential Intents Router on BNB Smart Chain",
+      "source": "github",
+      "source_url": "https://github.com/syk808/whisperintent-bnb",
+      "website": null,
+      "github": "https://github.com/syk808/whisperintent-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-19",
       "verified": false,
       "verification": "未核验"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:02:21.248771+00:00",
+  "generated_at": "2026-12-18T17:34:20.626460+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6318,6 +6318,54 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-18",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "cook-6414a3",
+      "name": "COOK",
+      "description": "Let Claude Cook — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/0x319Cc67EEaE141fA4edbf209F8dECf77551a7777",
+      "github": null,
+      "x": "https://x.com/Esotericgul/status/2132057748338589765",
+      "contract_address": "0x319cc67eeae141fa4edbf209f8decf77551a7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-c9cb19",
+      "name": "绿帽",
+      "description": "绿帽 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/Four_FORM_",
+      "contract_address": "0x457feb29f5119e9dd498bb27676e9cb0a2dfffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-1660f9",
+      "name": "电子羊",
+      "description": "GOAT.exe — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0x8538cdd6fd820cee7d89a39673c34f6fda007777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-19",
       "verified": false,
       "verification": "未核验"
     }
