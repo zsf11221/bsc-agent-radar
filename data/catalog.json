@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:34:20.626460+00:00",
+  "generated_at": "2026-12-18T21:45:53.226998+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7609,6 +7609,22 @@
       "source_url": "https://github.com/syk808/whisperintent-bnb",
       "website": null,
       "github": "https://github.com/syk808/whisperintent-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "tirai-bnb-65530b",
+      "name": "tirai-bnb",
+      "description": "Privacy preflight for AI-agent payments on BNB Chain, AnomaPay track",
+      "source": "github",
+      "source_url": "https://github.com/dogsme/tirai-bnb",
+      "website": null,
+      "github": "https://github.com/dogsme/tirai-bnb",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
