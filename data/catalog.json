@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:48:06.741578+00:00",
+  "generated_at": "2026-12-18T11:02:21.248771+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7513,6 +7513,38 @@
       "source_url": "https://github.com/Stayfinmatch/agentlaunch-guard",
       "website": null,
       "github": "https://github.com/Stayfinmatch/agentlaunch-guard",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-18",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ripyu-45c1ba",
+      "name": "Ripyu",
+      "description": "BNB Chain payout agent: every request through the Nym mixnet, fail-closed guard, hash-chained ledger. Live on BSC mainnet",
+      "source": "github",
+      "source_url": "https://github.com/webski101/Ripyu",
+      "website": null,
+      "github": "https://github.com/webski101/Ripyu",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-18",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "binance-agentic-nexus-3d7dde",
+      "name": "binance-agentic-nexus",
+      "description": "CLI-first AI agent toolkit for Binance market research, CEX trading workflows, Web3 skills, prediction markets, and Binance Square automation.",
+      "source": "github",
+      "source_url": "https://github.com/zws13579/binance-agentic-nexus",
+      "website": null,
+      "github": "https://github.com/zws13579/binance-agentic-nexus",
       "x": null,
       "contract_address": null,
       "token_status": "no_token",
