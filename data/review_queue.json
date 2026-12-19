@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:45:53.226998+00:00",
+  "generated_at": "2026-12-19T01:05:52.637718+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6523,6 +6523,38 @@
       "github": null,
       "x": "https://x.com/ACTAVAAI",
       "contract_address": "0xb06aa058080354781429b26fbe9099ff4f3cffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "astrablox-ea3418",
+      "name": "ASTRABLOX",
+      "description": "ASTRABLOX — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.astrablox.fun",
+      "github": null,
+      "x": "https://x.com/astrabloxfun/status/2134091311720362218",
+      "contract_address": "0x0b91f8a094536ed3fda36ee5a1c9563b0c32ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "goat-14cecb",
+      "name": "goat",
+      "description": "goat — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://goatai.fun/",
+      "github": null,
+      "x": "https://x.com/goataifun/status/2134076511422726261?a=9fjIuA0bBiCRTvTdpxM&s=20",
+      "contract_address": "0x91acc7cf552ca9b435c166bda41d81a3a2e37777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-19",
