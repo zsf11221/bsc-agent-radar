@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:05:52.637718+00:00",
+  "generated_at": "2026-12-19T07:38:35.511962+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7625,6 +7625,22 @@
       "source_url": "https://github.com/dogsme/tirai-bnb",
       "website": null,
       "github": "https://github.com/dogsme/tirai-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "shielded-agent-rpc-004157",
+      "name": "shielded-agent-rpc",
+      "description": "Private RPC for BNB Chain AI agents via Nym mixnet — declared flows, routing report, fail-closed, phone 5/5 live proof.",
+      "source": "github",
+      "source_url": "https://github.com/Rush69/shielded-agent-rpc",
+      "website": "https://rush69.github.io/shielded-agent-rpc/",
+      "github": "https://github.com/Rush69/shielded-agent-rpc",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
