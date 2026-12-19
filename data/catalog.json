@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:14:35.056460+00:00",
+  "generated_at": "2026-12-19T21:57:30.962562+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -7756,6 +7756,38 @@
       "x": null,
       "contract_address": null,
       "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "404agent-c4b8d7",
+      "name": "404agent",
+      "description": "404Agent — private AI agent payments with policy controls and a Hinkal MCP/SDK dry-run on BNB Chain.",
+      "source": "github",
+      "source_url": "https://github.com/Ghost403-ux/404agent",
+      "website": null,
+      "github": "https://github.com/Ghost403-ux/404agent",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "nullcap-4d848c",
+      "name": "nullcap",
+      "description": "Confidential AI Agent Spending Vault (Zama FHEVM ERC-7984), Nym 5-Hop Mixnet RPC Shield, Official AnomaPay ARM Studio & 16-Vector EIP-7702 Anti-Drain Firewall on BNB Chain",
+      "source": "github",
+      "source_url": "https://github.com/oxbfnohom/nullcap",
+      "website": "https://nullcap-livid.vercel.app",
+      "github": "https://github.com/oxbfnohom/nullcap",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-20",
       "verified": false,
