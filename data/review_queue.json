@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:57:33.100098+00:00",
+  "generated_at": "2026-12-19T18:14:35.056460+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6622,6 +6622,38 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-19",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "swooplet-ba1ff4",
+      "name": "Swooplet",
+      "description": "Swooplet — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://github.com/kareem-g/swooplet#readme",
+      "github": null,
+      "x": "https://x.com/Wrizzy_/status/2134350935099064415?a=kh7NkOBRBI1gAenz8sw&s=20",
+      "contract_address": "0xb3b2c473cbbc33f7cb69344cf3367f3cfaeeffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "swooplet-bd3149",
+      "name": "SWOOPLET",
+      "description": "Swooplet — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://github.com/kareem-g/swooplet#readme",
+      "github": null,
+      "x": "https://x.com/Wrizzy_/status/2134350935099064415?a=kh7NkOBRBI1gAenz8sw&s=20",
+      "contract_address": "0x0d824abc82c890eb7a1c4465037915772df37777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
       "verified": false,
       "verification": "未核验"
     }
