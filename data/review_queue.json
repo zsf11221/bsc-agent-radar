@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:44:22.864130+00:00",
+  "generated_at": "2026-12-20T05:59:07.046343+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6763,6 +6763,38 @@
       "github": null,
       "x": null,
       "contract_address": "0x5780d14b2a352eeb8c158f19dc8c72d165144444",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-86b810",
+      "name": "上岸",
+      "description": "上岸上岸何处是岸 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.bilibili.com/video/BV1v9mSzTEy2/?spm_id_from=333.337.search-card.all.click&vd_source=9da2603ee6ed336c4a9122021447f318",
+      "github": null,
+      "x": "https://x.com/whyyoutouzhele/status/2134348053024784871",
+      "contract_address": "0xdf493d607b12e6efead32d4b91c48d5423e97777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ai-344e6e",
+      "name": "启元Ai",
+      "description": "启元Ai — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0xc526681e42b422678ef0935970778e4d9b837777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-20",
