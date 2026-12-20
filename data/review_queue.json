@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:10:55.568762+00:00",
+  "generated_at": "2026-12-20T21:20:34.992187+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6891,6 +6891,22 @@
       "github": null,
       "x": "https://x.com/Polymarket/status/2134696978487369780",
       "contract_address": "0x9eacc9620e9cf9608a6e4ba7a1caab656d37ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "kraft-37b7fa",
+      "name": "KRAFT",
+      "description": "KRAFT — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://crafteconomy.io",
+      "github": null,
+      "x": "https://x.com/crafteconomy_",
+      "contract_address": "0x00e7ec8a784d74873a11bd022c3ee8e102f5ffff",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-21",
