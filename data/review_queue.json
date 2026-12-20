@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:58:10.810028+00:00",
+  "generated_at": "2026-12-20T17:10:55.568762+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6830,6 +6830,70 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "usedtoy-47c54c",
+      "name": "USEDTOY",
+      "description": "AI Flea Market Flip — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/meltyonsol/status/2134697384039067852",
+      "contract_address": "0x30e0d7bf0de3472eafcc12fb43473d6c4a207777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "usedtoy-59140d",
+      "name": "USEDTOY",
+      "description": "AI Flea Market Flip — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/meltyonsol/status/2134697384039067852",
+      "contract_address": "0xedfa18ad57fa0b7b8a852916264ca109dc627777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "declade-15c816",
+      "name": "DECLADE",
+      "description": "Declade — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/0xf2dF3Ac396ad786201B9F6140Fb54B4eD0897777",
+      "github": null,
+      "x": "https://x.com/Polymarket/status/2134696978487369780",
+      "contract_address": "0xf2df3ac396ad786201b9f6140fb54b4ed0897777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "declade-368e84",
+      "name": "declade",
+      "description": "declade — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/Polymarket/status/2134696978487369780",
+      "contract_address": "0x9eacc9620e9cf9608a6e4ba7a1caab656d37ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-21",
       "verified": false,
       "verification": "未核验"
     }
