@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:59:07.046343+00:00",
+  "generated_at": "2026-12-20T11:58:10.810028+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6795,6 +6795,38 @@
       "github": null,
       "x": null,
       "contract_address": "0xc526681e42b422678ef0935970778e4d9b837777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "instar-bb44d2",
+      "name": "INSTAR",
+      "description": "Instar — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://instar.lamportrobotics.com/",
+      "github": null,
+      "x": "https://x.com/instarbuilds",
+      "contract_address": "0x7c0358c4e293c0271f71404e5fbdba47c03d7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-20",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "facai-f47b9f",
+      "name": "FACAI",
+      "description": "發/FACAI — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0xc468087d82610e1d6cdc4c53382c3e355ead7777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-20",
