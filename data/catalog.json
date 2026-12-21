@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:20:34.992187+00:00",
+  "generated_at": "2026-12-21T01:00:36.623407+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -8009,6 +8009,22 @@
       "source_url": "https://github.com/mdmosfikur6630-spec/tapeout-agentic-wallet-skill",
       "website": null,
       "github": "https://github.com/mdmosfikur6630-spec/tapeout-agentic-wallet-skill",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "bnb-agent-marketplace-1367d8",
+      "name": "BNB-Agent-Marketplace",
+      "description": "DeFi agents you can verify before you sign. We probed 66 ERC-8004 agents on BSC; none carried on-chain reputation, so KaizenScope replaces the claim with the receipt: bounded plans, buyer-signed execution, payment captured only after on-chain verification. 4 categories, 4 settled receipts on BSC Testnet.",
+      "source": "github",
+      "source_url": "https://github.com/kaizenbnb/BNB-Agent-Marketplace",
+      "website": "https://bnb-agent-marketplace.vercel.app",
+      "github": "https://github.com/kaizenbnb/BNB-Agent-Marketplace",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",

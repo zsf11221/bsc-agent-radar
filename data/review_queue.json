@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:20:34.992187+00:00",
+  "generated_at": "2026-12-21T01:00:36.623407+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6907,6 +6907,38 @@
       "github": null,
       "x": "https://x.com/crafteconomy_",
       "contract_address": "0x00e7ec8a784d74873a11bd022c3ee8e102f5ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "doomers-63bc3f",
+      "name": "DOOMERS",
+      "description": "AI Doomers — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/0x4eCFc0981B319A7C2088Be04C48c7df9573A7777",
+      "github": null,
+      "x": "https://x.com/MarioNawfal/status/2134813440309141838",
+      "contract_address": "0x4ecfc0981b319a7c2088be04c48c7df9573a7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "daughter-aac40a",
+      "name": "DAUGHTER",
+      "description": "EIM1 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/dummerspast39",
+      "contract_address": "0xa1a44c83412504f8f8c78e7f3783fa15021affff",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-21",
