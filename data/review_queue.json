@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:38:42.908676+00:00",
+  "generated_at": "2026-12-21T18:46:20.368092+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -6942,6 +6942,54 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "muster-24481f",
+      "name": "MUSTER",
+      "description": "Muster  — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.musterbot.xyz/",
+      "github": null,
+      "x": "https://x.com/MusterB0t",
+      "contract_address": "0xca32d6bd0f6ac2c8773ff64b76aaed2d861bffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-22",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-5da0a5",
+      "name": "해치",
+      "description": "My Secret Friend Hechi — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://english.seoul.go.kr/seouls-mascot-hechi-goes-global-on-netflix-building-on-20-million-youtube-views/",
+      "github": null,
+      "x": "https://x.com/neildevvv/status/2135079947949453336",
+      "contract_address": "0xbf7f305bf54d6fd9af8f6f400ad8ea00cb167777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-22",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-28a596",
+      "name": "词元",
+      "description": "Token — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.news.cn/20261221/7824716c387d400585c60387307db7b5/c.html",
+      "github": null,
+      "x": "https://x.com/Narra_Creator/status/2135003466850357384",
+      "contract_address": "0x6fe3f8b0492f778545c99431c77d3d180f147777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-22",
       "verified": false,
       "verification": "未核验"
     }

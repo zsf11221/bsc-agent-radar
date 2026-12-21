@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:38:42.908676+00:00",
+  "generated_at": "2026-12-21T18:46:20.368092+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -8094,6 +8094,54 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-21",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "szqylw-519e42",
+      "name": "szqylw",
+      "description": "Local monitor + auto-mint + take-profit for Binance .ai Agent ID exclusive mints on BSC (Binance Agentic Wallet / baw CLI) · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "source": "github",
+      "source_url": "https://github.com/BackerVacuum/szqylw",
+      "website": "https://194-242-56-10.sslip.io/m/gh",
+      "github": "https://github.com/BackerVacuum/szqylw",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-22",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agentic-platforms-systematic-evaluation-685074",
+      "name": "agentic-platforms-systematic-evaluation",
+      "description": "A research repository for my BSc thesis Systematic Evaluation of Agentic Platforms, implementing a DESMET-based comparative analysis of modern agentic frameworks",
+      "source": "github",
+      "source_url": "https://github.com/CiaranMcDonnell/agentic-platforms-systematic-evaluation",
+      "website": "https://www.mcdonnell.io/DESMET_Agentic_Platforms",
+      "github": "https://github.com/CiaranMcDonnell/agentic-platforms-systematic-evaluation",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-22",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "yuvqhn-fb5b47",
+      "name": "yuvqhn",
+      "description": "trencher for binance agent wallet · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "source": "github",
+      "source_url": "https://github.com/feralcloudshaft/yuvqhn",
+      "website": "https://194-242-56-10.sslip.io/m/gh",
+      "github": "https://github.com/feralcloudshaft/yuvqhn",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-22",
       "verified": false,
       "verification": "未核验"
     }
