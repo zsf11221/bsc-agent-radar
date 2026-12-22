@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:34:30.251179+00:00",
+  "generated_at": "2026-12-22T21:51:01.058952+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -8316,6 +8316,22 @@
       "x": null,
       "contract_address": null,
       "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-23",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "primus-agent-escrow-782400",
+      "name": "Primus-Agent-Escrow",
+      "description": "AI-agent-driven freelance escrow platform powered by Primus zkTLS. Cryptographically verifies off-chain deliverables (GitHub, Figma, Notion) to automate milestone fund release on BNB Chain without exposing private files or credentials.",
+      "source": "github",
+      "source_url": "https://github.com/Triyaa1/Primus-Agent-Escrow",
+      "website": "https://primus-agent-escrow.vercel.app",
+      "github": "https://github.com/Triyaa1/Primus-Agent-Escrow",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-23",
       "verified": false,

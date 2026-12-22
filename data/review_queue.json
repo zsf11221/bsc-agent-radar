@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:34:30.251179+00:00",
+  "generated_at": "2026-12-22T21:51:01.058952+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -7243,6 +7243,22 @@
       "github": null,
       "x": "https://x.com/AutonomBSC/status/2135318267778453961",
       "contract_address": "0x2d20534907b6033121b71bb3395feb51e10e7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-23",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "cgpt-e749b9",
+      "name": "CGPT",
+      "description": "ChainGPT — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.chaingpt.org/",
+      "github": null,
+      "x": "https://x.com/Chain_GPT",
+      "contract_address": "0xa61c2f2d5136d2b41ebe990be2b062e6b7a38888",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-23",
