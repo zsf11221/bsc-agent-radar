@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:51:01.058952+00:00",
+  "generated_at": "2026-12-23T02:02:00.459938+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -7259,6 +7259,22 @@
       "github": null,
       "x": "https://x.com/Chain_GPT",
       "contract_address": "0xa61c2f2d5136d2b41ebe990be2b062e6b7a38888",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-23",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "jepa-46178c",
+      "name": "JEPA",
+      "description": "360 JEPA — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/0xF6bEb60C1B290d2F29bcA8827D02E3cddC217777",
+      "github": null,
+      "x": "https://twitter.com/SDNsmartcity/status/2133894572262428760",
+      "contract_address": "0xf6beb60c1b290d2f29bca8827d02e3cddc217777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-23",
