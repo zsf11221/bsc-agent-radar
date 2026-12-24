@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:31:42.430984+00:00",
+  "generated_at": "2026-12-24T23:23:39.399326+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -7963,6 +7963,22 @@
       "github": null,
       "x": "https://x.com/Samonsol1/status/2136118881227796582",
       "contract_address": "0x9f6955200cc8be683a4b7e76b5164863f3527777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-25",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "aisanta-8fbf93",
+      "name": "AISANTA",
+      "description": "AI Santa — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/Scobleizer/status/2136239188622348681",
+      "contract_address": "0x52d36c54311cc02eeb2ea53ebe4a1f5698c6ffff",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-25",
