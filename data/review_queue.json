@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:25:18.271809+00:00",
+  "generated_at": "2026-12-25T19:39:50.067767+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8094,6 +8094,22 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-25",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "toki-2cb1f3",
+      "name": "TOKI",
+      "description": "Toki Kurose — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://sloptok.me/",
+      "github": null,
+      "x": "https://x.com/sloptokme",
+      "contract_address": "0x79214aa4d2a3eb300882d035b1dcb67552ecffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-26",
       "verified": false,
       "verification": "未核验"
     }
