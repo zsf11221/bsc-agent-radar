@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:39:50.067767+00:00",
+  "generated_at": "2026-12-25T23:48:20.641322+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -9228,6 +9228,38 @@
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-26",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agent-templates-2a51e8",
+      "name": "agent-templates",
+      "description": "Working AI agents for BNB Chain. Take one, make it yours, and get hired.",
+      "source": "github",
+      "source_url": "https://github.com/Pokter-xyz/agent-templates",
+      "website": "https://pokter.xyz",
+      "github": "https://github.com/Pokter-xyz/agent-templates",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-26",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "xrpc-bot-starter-b0881f",
+      "name": "xrpc-bot-starter",
+      "description": "Zero-dependency starter scripts for EVM/BTC trading bots, Anti-Honeypot scanners, Anti-MEV execution, and autonomous MCP + L402/x402 AI agents powered by xrpc.sh.",
+      "source": "github",
+      "source_url": "https://github.com/juanmenesesxcom-sudo/xrpc-bot-starter",
+      "website": "https://xrpc.sh",
+      "github": "https://github.com/juanmenesesxcom-sudo/xrpc-bot-starter",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
       "chain": 56,
       "first_seen": "2026-12-26",
       "verified": false,
