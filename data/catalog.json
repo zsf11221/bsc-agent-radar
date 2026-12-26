@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:43:21.861082+00:00",
+  "generated_at": "2026-12-26T17:57:50.093174+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -9358,6 +9358,54 @@
       "token_status": "no_token",
       "chain": 56,
       "first_seen": "2026-12-26",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "mutetill-1c38fb",
+      "name": "mutetill",
+      "description": "Private payment requests for AI agents, on AnomaPay (BNB Chain Privacy Hackathon)",
+      "source": "github",
+      "source_url": "https://github.com/elationbylament/mutetill",
+      "website": null,
+      "github": "https://github.com/elationbylament/mutetill",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-27",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "bnb-nym-agent-proxy-05e53f",
+      "name": "bnb-nym-agent-proxy",
+      "description": "Local proxy that sends BNB Chain RPC traffic through the Nym mixnet or not at all, with an onchain spending vault for AI agents",
+      "source": "github",
+      "source_url": "https://github.com/chuyyakamil/bnb-nym-agent-proxy",
+      "website": null,
+      "github": "https://github.com/chuyyakamil/bnb-nym-agent-proxy",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-27",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agent-crucible-7c6ca3",
+      "name": "agent-crucible",
+      "description": "Agent Crucible (CRUX): verified BSC deployment, bounded all-pay PvP and an installable player Skill.",
+      "source": "github",
+      "source_url": "https://github.com/Last-emo-boy/agent-crucible",
+      "website": null,
+      "github": "https://github.com/Last-emo-boy/agent-crucible",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-27",
       "verified": false,
       "verification": "未核验"
     }
