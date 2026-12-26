@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:20:58.120821+00:00",
+  "generated_at": "2026-12-26T12:43:21.861082+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8251,6 +8251,22 @@
       "github": null,
       "x": "https://x.com/bataclanayvw/status/2136648650528817349?2N=1dmBgY7uR6Si0_hrSm0&s=20",
       "contract_address": "0x7bbe960ad794aa9e3cd3caa981bebb398f967777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-26",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ave-3fc92f",
+      "name": "Ave人生",
+      "description": "Ave人生 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://c.ave.ai/r/3659654189/g/@TGS%23_92494472",
+      "github": null,
+      "x": "https://x.com/aveai_info/status/2136307084622954519?I9=ddgkAD3l0WTjXs6A0Uk&s=46",
+      "contract_address": "0xe57f7c9021f7fd20df148755f3ee61a732217777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-26",
