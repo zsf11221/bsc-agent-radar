@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:39:50.206795+00:00",
+  "generated_at": "2026-12-27T01:18:15.604605+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -9417,6 +9417,38 @@
       "source_url": "https://github.com/Dyno8K/symplex-highway",
       "website": null,
       "github": "https://github.com/Dyno8K/symplex-highway",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-27",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "shieldleash-e710f0",
+      "name": "shieldleash",
+      "description": "Private payments for AI agents, with human-set limits — a policy layer for AnomaPay shielded payments (BNB Chain Privacy Hackathon, AnomaPay track). Live: https://shieldleash.vercel.app",
+      "source": "github",
+      "source_url": "https://github.com/robetz1487/shieldleash",
+      "website": "https://shieldleash.vercel.app",
+      "github": "https://github.com/robetz1487/shieldleash",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-27",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "agent-wallet-gate-7e9c34",
+      "name": "agent-wallet-gate",
+      "description": "Read-only preflight gate for AI agent wallets: check an EVM/BSC contract call before an agent signs it. Never signs, never sends.",
+      "source": "github",
+      "source_url": "https://github.com/wabqlpeng2/agent-wallet-gate",
+      "website": null,
+      "github": "https://github.com/wabqlpeng2/agent-wallet-gate",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
