@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:18:15.604605+00:00",
+  "generated_at": "2026-12-27T08:30:56.207542+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8459,6 +8459,38 @@
       "github": null,
       "x": "https://x.com/NoriNvdaDog/status/2136938760961184198",
       "contract_address": "0x304963d8ab262acf18918bcf44f389d0539b7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-27",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ecohuman-1-51e397",
+      "name": "EcoHuman-1",
+      "description": "EcoHuman-1 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/herrdevs/status/2137103103522455669?Ow=h_SXTpRmYJdeNOqppHg&s=20",
+      "contract_address": "0x59ccd41d90fdb7e6291767a12dff260dee98ffff",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-27",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-b66392",
+      "name": "量子羊",
+      "description": "量子羊 — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": null,
+      "contract_address": "0x6ce32506d924ff74c46d9b8782665acc4c7b7777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-27",
