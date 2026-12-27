@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:58:21.290150+00:00",
+  "generated_at": "2026-12-27T20:32:53.739041+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8558,6 +8558,38 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-27",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "offrouter-578db3",
+      "name": "OFFROUTER",
+      "description": "OffRouter — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://offrouter.org/",
+      "github": null,
+      "x": "https://x.com/OffRouter",
+      "contract_address": "0x3455e0f75ab98b0667cf5614d0573d08c6197777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-28",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "grok-vs-ai-36437c",
+      "name": "Grok Vs Ai",
+      "description": "Grok Vs Gemini — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://x.com/elonmusk/status/2137043760143814680",
+      "github": null,
+      "x": "https://x.com/elonmusk/status/2137043760143814680",
+      "contract_address": "0x785f57cb008283ee1f99bfc0478168b24c1f7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-28",
       "verified": false,
       "verification": "未核验"
     }
