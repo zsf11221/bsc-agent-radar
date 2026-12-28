@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:53:24.406735+00:00",
+  "generated_at": "2026-12-28T18:48:15.117903+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8606,6 +8606,54 @@
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-28",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "mira-277304",
+      "name": "MIRA",
+      "description": "Mira Luxoria — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://mira.luxoria.gallery/",
+      "github": null,
+      "x": "https://x.com/saelww/status/2137620672842981715?s=20",
+      "contract_address": "0xa7b54b23ecd9e69c1a4a1ca62f023637be617777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "ai-deb4b7",
+      "name": "AI队长",
+      "description": "Captain Agent — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://www.cs.cmu.edu/~sarsen/publications/arseneau_AAAI_2000.pdf#page=5",
+      "github": null,
+      "x": "https://x.com/IshowFinence/status/2137541303751897199",
+      "contract_address": "0xca5200000000000000000086742a7547e4727777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-89b4d5",
+      "name": "橘仔",
+      "description": "Juzai — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/ShLetsMeet/status/2137543266224509427",
+      "contract_address": "0xca5200000000000000000076e040fc09d0457777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-29",
       "verified": false,
       "verification": "未核验"
     }

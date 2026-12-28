@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:53:24.406735+00:00",
+  "generated_at": "2026-12-28T18:48:15.117903+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -9854,6 +9854,54 @@
       "token_status": "no_token",
       "chain": 56,
       "first_seen": "2026-12-28",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "bnbot-cli-574466",
+      "name": "bnbot-cli",
+      "description": "BNBOT CLI by Prori (prori.ai) — AI-powered personal brand and social media automation CLI for 40+ platforms.",
+      "source": "github",
+      "source_url": "https://github.com/bnbot-ai/bnbot-cli",
+      "website": "https://bnbot.ai",
+      "github": "https://github.com/bnbot-ai/bnbot-cli",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "kovo-cb654c",
+      "name": "kovo",
+      "description": "Privacy proxy for AI agents on BNB Chain: Nym mixnet routing, fresh ERC-5564 spending wallets, and scrubbed x402/B402 payments.",
+      "source": "github",
+      "source_url": "https://github.com/kblaq1178/kovo",
+      "website": null,
+      "github": "https://github.com/kblaq1178/kovo",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "mixguard-bnb-bbb25f",
+      "name": "mixguard-bnb",
+      "description": "MixGuard BNB — Fail-closed Nym Mixnet JSON-RPC Gateway, Multicall3 Optimizer & MCP Server for BNB Chain",
+      "source": "github",
+      "source_url": "https://github.com/duongynhi000006-tech/mixguard-bnb",
+      "website": "https://duongynhi000006-tech.github.io/mixguard-bnb/",
+      "github": "https://github.com/duongynhi000006-tech/mixguard-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-29",
       "verified": false,
       "verification": "未核验"
     }
