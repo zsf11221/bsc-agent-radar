@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:32:53.739041+00:00",
+  "generated_at": "2026-12-28T00:48:50.951804+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -9676,6 +9676,22 @@
       "x": null,
       "contract_address": null,
       "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-28",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "veilintent-near-8c8b63",
+      "name": "veilintent-near",
+      "description": "VeilIntent — Confidential AI Agent Mandate Engine & MEV-Shielded Cross-Chain Desk on NEAR Confidential Intents + BNB Smart Chain",
+      "source": "github",
+      "source_url": "https://github.com/zhangzhen5210722-coder/veilintent-near",
+      "website": null,
+      "github": "https://github.com/zhangzhen5210722-coder/veilintent-near",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-28",
       "verified": false,

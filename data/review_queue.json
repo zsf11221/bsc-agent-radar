@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:32:53.739041+00:00",
+  "generated_at": "2026-12-28T00:48:50.951804+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8587,6 +8587,22 @@
       "github": null,
       "x": "https://x.com/elonmusk/status/2137043760143814680",
       "contract_address": "0x785f57cb008283ee1f99bfc0478168b24c1f7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-28",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "neuroworm-dc40c6",
+      "name": "NEUROWORM",
+      "description": "Neuroworm — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://neuroworm.lol",
+      "github": null,
+      "x": "https://x.com/neurowormfun",
+      "contract_address": "0x46f918b658669553e3a022348cbd8444df647777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-28",
