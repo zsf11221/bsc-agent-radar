@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:15:46.332688+00:00",
+  "generated_at": "2026-12-29T10:40:07.452004+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8731,6 +8731,38 @@
       "github": null,
       "x": "https://x.com/Kalshi/status/2137677976183464413",
       "contract_address": "0x5c7add206ec8281b09b30a4f121eb48858997777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "di-3882a1",
+      "name": "DI",
+      "description": "Doctor Inu — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/himothydevvv/status/2135650569826037923",
+      "contract_address": "0x64f913576793a6a2a7362b2bb227a50fa8bf7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "impeccable-4c2cff",
+      "name": "Impeccable",
+      "description": "Impeccable — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://github.com/pbakaus/impeccable",
+      "github": null,
+      "x": "https://x.com/ashthebonder/status/2137859927502725612",
+      "contract_address": "0x278b28cb368df85cb5df9b47b7dcf93a65eeffff",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-29",
