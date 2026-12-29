@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:40:07.452004+00:00",
+  "generated_at": "2026-12-29T18:39:42.105367+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -10078,6 +10078,38 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-29",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "cipher-mandate-72ef2f",
+      "name": "cipher-mandate",
+      "description": "CipherMandate - Confidential AI Agent Treasury Mandate & Private Intent Execution on BNB Chain (Zama FHE + NEAR Intents + Nym Mixnet)",
+      "source": "github",
+      "source_url": "https://github.com/feijiedeai/cipher-mandate",
+      "website": null,
+      "github": "https://github.com/feijiedeai/cipher-mandate",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "swarm-rescue-marl-ad1ef7",
+      "name": "swarm-rescue-marl",
+      "description": "Multi-agent RL for search and rescue: a drone and ground rovers trained with PPO in a custom MuJoCo environment. BSc thesis, University of Deusto.",
+      "source": "github",
+      "source_url": "https://github.com/IkerCubillo/swarm-rescue-marl",
+      "website": null,
+      "github": "https://github.com/IkerCubillo/swarm-rescue-marl",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-30",
       "verified": false,
       "verification": "未核验"
     }
