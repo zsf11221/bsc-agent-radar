@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:55:22.404634+00:00",
+  "generated_at": "2026-12-30T21:56:04.230167+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -10222,6 +10222,22 @@
       "token_status": "no_token",
       "chain": 56,
       "first_seen": "2026-12-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "13fatimazohra-ux-3ace29",
+      "name": "13fatimazohra-ux",
+      "description": "Hi, I'm Fatima, a product designer working on AI agents and voice interfaces. I have a BSc in Computer Science and basic HTML and CSS. Case studies: https://fatimaz.framer.website/",
+      "source": "github",
+      "source_url": "https://github.com/13fatimazohra-ux/13fatimazohra-ux",
+      "website": null,
+      "github": "https://github.com/13fatimazohra-ux/13fatimazohra-ux",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-31",
       "verified": false,
       "verification": "未核验"
     }
