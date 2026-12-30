@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:45:43.016297+00:00",
+  "generated_at": "2026-12-30T15:55:22.404634+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8891,6 +8891,38 @@
       "github": null,
       "x": "https://x.com/bobi14362801/status/2135296181194363350?Dk=4E0AIEleZL5nnA6UtZg&s=46",
       "contract_address": "0xe343261a3dc8da113f6c0824b81c97622fd57777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "alch-f3980d",
+      "name": "ALCH",
+      "description": "Alchemist AI — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://alchemistai.app",
+      "github": null,
+      "x": "https://x.com/alchemistAIapp",
+      "contract_address": "0xca6bca3e35019ce271daa8449db1b84897517777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "aictv-2eb31b",
+      "name": "AICTV",
+      "description": "AI China Television — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://aictv.tv/",
+      "github": null,
+      "x": "https://x.com/tv_aictv",
+      "contract_address": "0x63207d3b5fd272ee693b8cb16d19a6acc0456666",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-30",
