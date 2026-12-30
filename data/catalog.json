@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:17:45.482249+00:00",
+  "generated_at": "2026-12-30T07:45:43.016297+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -10108,6 +10108,38 @@
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2026-12-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "nymshield-bnb-aca7df",
+      "name": "nymshield-bnb",
+      "description": "Fail-closed Nym Mixnet privacy router, socket-level leak guard, BNB Chain wallet CLI, and MCP AI Agent server for BSC, opBNB L2, and BNB Greenfield.",
+      "source": "github",
+      "source_url": "https://github.com/shang309073819/nymshield-bnb",
+      "website": "https://shang309073819.github.io/nymshield-bnb/",
+      "github": "https://github.com/shang309073819/nymshield-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2026-12-30",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "aegisquant-bnb-89b7f7",
+      "name": "aegisquant-bnb",
+      "description": "Confidential Autonomous DeFi Intent & Risk-Guarded MCP Agent for BNB Chain (Zama fhEVM + Nym Mixnet + Zero-Lookahead VPIN)",
+      "source": "github",
+      "source_url": "https://github.com/Lucas-FManager/aegisquant-bnb",
+      "website": null,
+      "github": "https://github.com/Lucas-FManager/aegisquant-bnb",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
       "chain": 56,
       "first_seen": "2026-12-30",
       "verified": false,
