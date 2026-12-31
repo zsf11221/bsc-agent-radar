@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:56:04.230167+00:00",
+  "generated_at": "2026-12-31T02:23:12.248453+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8939,6 +8939,38 @@
       "github": null,
       "x": "https://x.com/esotericpigeon/status/2138331535166374063?LW=ggjjBjEVplXUip1ExI0",
       "contract_address": "0xca52000000000000000000422ea7dacdf6c17777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-31",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "goo-9c4e4f",
+      "name": "GOO",
+      "description": "Quantum Goo — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://mkorpman.com/research/evil-attractor-states/",
+      "github": null,
+      "x": "https://x.com/jeff_on_eth/status/2138400330794533189?s=46",
+      "contract_address": "0x4033ce899f01a390e391861491c842e49bca6801",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-31",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "goo-f67738",
+      "name": "GOO",
+      "description": "Quantum Goo — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://mkorpman.com/research/evil-attractor-states/",
+      "github": null,
+      "x": "https://x.com/jeff_on_eth/status/2138400330794533189?s=46",
+      "contract_address": "0xc2e27b975e8d11461ec33e3e1ec53ad236834444",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-31",
