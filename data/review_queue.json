@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:23:12.248453+00:00",
+  "generated_at": "2026-12-31T10:27:10.830355+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -8971,6 +8971,38 @@
       "github": null,
       "x": "https://x.com/jeff_on_eth/status/2138400330794533189?s=46",
       "contract_address": "0xc2e27b975e8d11461ec33e3e1ec53ad236834444",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-31",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "unknown-0bdea4",
+      "name": "洛天依",
+      "description": "Luo Tianyi — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/enaki/status/2138581553966133439",
+      "contract_address": "0xca52000000000000000000e06042adf361a07777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2026-12-31",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "aid-028e81",
+      "name": "AID",
+      "description": "AI DEVIL — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/aidevilai?s=11⁠",
+      "contract_address": "0xb3507dd7ecf2617991647b4145c1d3a0dd607777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2026-12-31",
