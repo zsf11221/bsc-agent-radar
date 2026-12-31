@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:27:10.830355+00:00",
+  "generated_at": "2026-12-31T18:32:40.746146+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -10270,6 +10270,22 @@
       "token_status": "unknown",
       "chain": 56,
       "first_seen": "2026-12-31",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "nulltrace-80f640",
+      "name": "nulltrace",
+      "description": "Your agent. No trace. Private Telegram AI agent for BNB Chain, routed through the Nym mixnet.",
+      "source": "github",
+      "source_url": "https://github.com/nialthony/nulltrace",
+      "website": null,
+      "github": "https://github.com/nialthony/nulltrace",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2027-01-01",
       "verified": false,
       "verification": "未核验"
     }
