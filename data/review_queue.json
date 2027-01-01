@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:10:13.391212+00:00",
+  "generated_at": "2027-01-01T07:58:58.074321+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -9083,6 +9083,22 @@
       "github": null,
       "x": "https://x.com/zql88888",
       "contract_address": "0xfdc1694ed014b38372ee54a854371a7581157777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2027-01-01",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "singularity-a1eb46",
+      "name": "SINGULARITY",
+      "description": "Singularity — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://dex.coinmarketcap.com/token/bsc/0x052CF7347C3F5d9cfB5ce09ba336068985547777",
+      "github": null,
+      "x": "https://x.com/elonmusk/status/2007831396333850868",
+      "contract_address": "0x052cf7347c3f5d9cfb5ce09ba336068985547777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2027-01-01",

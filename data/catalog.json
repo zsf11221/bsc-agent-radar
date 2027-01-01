@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:10:13.391212+00:00",
+  "generated_at": "2027-01-01T07:58:58.074321+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -10300,6 +10300,22 @@
       "x": null,
       "contract_address": null,
       "token_status": "no_token",
+      "chain": 56,
+      "first_seen": "2027-01-01",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "vibeshield-nym-bsc-a3b1e8",
+      "name": "vibeshield-nym-bsc",
+      "description": "Sends BNB Chain requests through the Nym mixnet, for wallets, apps and AI agents, and checks a contract and a website before you sign. With a measured routing report.",
+      "source": "github",
+      "source_url": "https://github.com/zColdWater/vibeshield-nym-bsc",
+      "website": "https://zcoldwater.github.io/vibeshield-nym-bsc/",
+      "github": "https://github.com/zColdWater/vibeshield-nym-bsc",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
       "chain": 56,
       "first_seen": "2027-01-01",
       "verified": false,
