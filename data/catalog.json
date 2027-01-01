@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:32:40.746146+00:00",
+  "generated_at": "2027-01-01T00:10:13.391212+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -10284,6 +10284,22 @@
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2027-01-01",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "mcp-evm-rpc-2746ea",
+      "name": "mcp-evm-rpc",
+      "description": "EVM RPC (keyless): transactions, balances and blocks on Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain and Gnosis, read from public JSON-RPC nodes.",
+      "source": "github",
+      "source_url": "https://github.com/pipeworx-io/mcp-evm-rpc",
+      "website": null,
+      "github": "https://github.com/pipeworx-io/mcp-evm-rpc",
+      "x": null,
+      "contract_address": null,
+      "token_status": "no_token",
       "chain": 56,
       "first_seen": "2027-01-01",
       "verified": false,
