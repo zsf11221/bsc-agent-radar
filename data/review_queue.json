@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:37:41.686754+00:00",
+  "generated_at": "2027-01-02T03:13:35.493651+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -9211,6 +9211,22 @@
       "github": null,
       "x": "https://x.com/Kirodev7/status/2139064501278228491",
       "contract_address": "0xca52000000000000000000656390155ce7c07777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2027-01-02",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "justitia-f18313",
+      "name": "Justitia",
+      "description": "Justitia — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": "https://justitia-bsc.xyz/",
+      "github": null,
+      "x": "https://x.com/Justitiaibsc",
+      "contract_address": "0x10cf7284001b5f4e7c8557a82ed95763592d7777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2027-01-02",

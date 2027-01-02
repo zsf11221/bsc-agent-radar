@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:37:41.686754+00:00",
+  "generated_at": "2027-01-02T03:13:35.493651+00:00",
   "items": [
     {
       "id": "bsc-ia-scan-fb945e",
@@ -10393,6 +10393,22 @@
       "source_url": "https://github.com/davidjimenez1smr-crypto/rules-or-agents",
       "website": null,
       "github": "https://github.com/davidjimenez1smr-crypto/rules-or-agents",
+      "x": null,
+      "contract_address": null,
+      "token_status": "unknown",
+      "chain": 56,
+      "first_seen": "2027-01-02",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "blindreceipt-242c71",
+      "name": "blindreceipt",
+      "description": "An agent downloads another agent's file through Nym, checks it against the hash on BNB Chain, and gets refunded if it differs. BSC testnet.",
+      "source": "github",
+      "source_url": "https://github.com/aoyamari/blindreceipt",
+      "website": null,
+      "github": "https://github.com/aoyamari/blindreceipt",
       "x": null,
       "contract_address": null,
       "token_status": "unknown",
