@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:13:35.493651+00:00",
+  "generated_at": "2027-01-02T11:13:41.479669+00:00",
   "items": [
     {
       "id": "terafabai-96ff42",
@@ -9227,6 +9227,22 @@
       "github": null,
       "x": "https://x.com/Justitiaibsc",
       "contract_address": "0x10cf7284001b5f4e7c8557a82ed95763592d7777",
+      "token_status": "has_token",
+      "chain": 56,
+      "first_seen": "2027-01-02",
+      "verified": false,
+      "verification": "未核验"
+    },
+    {
+      "id": "koko-c0dba4",
+      "name": "Koko",
+      "description": "Koko the Goat — meme-rush 新币（补充源，仅看币）",
+      "source": "meme-rush",
+      "source_url": "https://www.bnbchain.org/en",
+      "website": null,
+      "github": null,
+      "x": "https://x.com/i/web/status/2139242004664221734",
+      "contract_address": "0xca520000000000000000006a4ae433c4775c7777",
       "token_status": "has_token",
       "chain": 56,
       "first_seen": "2027-01-02",
